@@ -109,7 +109,6 @@
     "rollup": "^4.6.0",
     "typescript": "4.8.3",
     "vite": "^5.0.2",
-    "vite-node": "^0.34.6",
     "vite-plugin-externalize-deps": "^0.1.5",
     "vite-plugin-inspect": "^0.7.42",
     "vite-plugin-node-polyfills": "workspace:*",
