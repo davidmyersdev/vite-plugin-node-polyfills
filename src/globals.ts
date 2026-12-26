@@ -2,7 +2,7 @@ import {
   type BooleanOrBuildTarget,
   type BuildTarget,
   isEnabled,
-} from './utils'
+} from './utils.js'
 
 export type GlobalName = typeof globals[number]
 
