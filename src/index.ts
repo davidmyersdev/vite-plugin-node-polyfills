@@ -4,8 +4,8 @@ import stdLibBrowser from 'node-stdlib-browser'
 import { handleCircularDependancyWarning } from 'node-stdlib-browser/helpers/rollup/plugin'
 import esbuildPlugin from 'node-stdlib-browser/helpers/esbuild/plugin'
 import type { Plugin } from 'vite'
-import { getModulesToPolyfill } from './modules'
-import { buildTrailingSlashNormalizer } from './plugins'
+import { getModulesToPolyfill } from './modules.js'
+import { buildTrailingSlashNormalizer } from './plugins.js'
 import {
   type BooleanOrBuildTarget,
   type ModuleName,
@@ -17,7 +17,7 @@ import {
   isNodeProtocolImport,
   toRegExp,
   withoutNodeProtocol,
-} from './utils'
+} from './utils.js'
 
 export type PolyfillOptions = {
   /**

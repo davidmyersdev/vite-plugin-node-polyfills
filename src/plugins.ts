@@ -1,7 +1,7 @@
 import { type Plugin } from 'vite'
-import { globals } from './globals'
-import { type ModuleName } from './modules'
-import * as regex from './regex'
+import { globals } from './globals.js'
+import { type ModuleName } from './modules.js'
+import * as regex from './regex.js'
 
 export const buildTrailingSlashNormalizer = ({
   modules,
